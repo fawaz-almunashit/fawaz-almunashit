@@ -29,4 +29,4 @@ I build applied AI systems, from LLM apps and AI agents to computer vision, robo
 
 Bachelor's degree in Computer Engineering, Taif University, class of 2027.
 
-Makkah, Saudi Arabia · [fawaz.tt6@gmail.com](mailto:fawaz.tt6@gmail.com)
+Riyadh, Saudi Arabia · [fawaz.tt6@gmail.com](mailto:fawaz.tt6@gmail.com)
